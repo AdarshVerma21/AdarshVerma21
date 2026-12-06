@@ -2,7 +2,6 @@
 
 **AI Engineer** & Third-year **B.Tech IT (AI/ML)** student building machine learning, deep learning, and LLM-powered applications (RAG, agentic workflows, and model explainability).
 
-- 💼 **Experience:** Former Data Analyst Intern at **Bluestock Fintech** (Jul–Sep 2026)
 - 🔬 **Research & Building:** Deepfake Detection Research on FaceForensics++ (`deepscan-deepfake-detection`)
 - 🧠 **Focus Areas:** LLMs • RAG & Vector Search • Agentic AI / MCP • Computer Vision & Explainability (Grad-CAM)
 - 📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/adarsh-verma-84499b394/) • [X (@AdarshVerma_02)](https://x.com/AdarshVerma_02) • [Email](mailto:vermaexperience@gmail.com)
