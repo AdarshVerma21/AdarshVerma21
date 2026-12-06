@@ -1,19 +1,19 @@
 ### Hi, I'm Adarsh Verma 👋
 
-**AI Engineer** focused on building LLM applications, RAG systems, multi-agent workflows, and computer vision / deepfake detection.
+**AI Engineer** & Third-year **B.Tech IT (AI/ML)** student building machine learning, deep learning, and LLM-powered applications (RAG, agentic workflows, and model explainability).
 
-- 🔬 **Research & Building:** AI-powered deepfake detection (`deepscan-deepfake-detection`)
-- 🧠 **Focus Areas:** LLM Engineering • RAG & Vector Search • Multi-Agent Systems • Computer Vision
-- 📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/adarsh-verma-84499b394/) • [X (@AdarshVerma_02)](https://x.com/AdarshVerma_02)
+- 💼 **Experience:** Former Data Analyst Intern at **Bluestock Fintech** (Jul–Sep 2026)
+- 🔬 **Research & Building:** Deepfake Detection Research on FaceForensics++ (`deepscan-deepfake-detection`)
+- 🧠 **Focus Areas:** LLMs • RAG & Vector Search • Agentic AI / MCP • Computer Vision & Explainability (Grad-CAM)
+- 📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/adarsh-verma-84499b394/) • [X (@AdarshVerma_02)](https://x.com/AdarshVerma_02) • [Email](mailto:vermaexperience@gmail.com)
 
 ---
 
 ### 🛠️ Tech Stack
 
-- **AI / ML:** Python, PyTorch, Hugging Face, LangChain / LangGraph, OpenAI / Gemini APIs
-- **Data & Retrieval:** Vector Databases, Embeddings, RAG Pipelines, Pandas, NumPy
-- **Backend & Web:** FastAPI, Node.js, TypeScript
-- **Tools:** Git, GitHub, Jupyter, Docker
+- **Languages:** Python, Java, SQL
+- **AI / ML & GenAI:** PyTorch, scikit-learn, Hugging Face Transformers, LangChain, LangGraph, ChromaDB, Pandas, NumPy
+- **Tools & Deployment:** FastAPI, Streamlit, Groq API, OpenAI API, Tavily, Linux, Git, GitHub
 
 ---
 
