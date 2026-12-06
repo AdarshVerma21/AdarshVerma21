@@ -22,7 +22,6 @@
 - **AWS:** Foundations of Prompt Engineering
 - **Kaggle:** Intermediate Machine Learning • Intro to Machine Learning
 - **freeCodeCamp:** Scientific Computing with Python (300 hours)
-- **HackerRank:** SQL (Intermediate)
 
 ---
 
