@@ -12,7 +12,7 @@
 
 - **AI / ML:** Python, PyTorch, Hugging Face, LangChain / LangGraph, OpenAI / Gemini APIs
 - **Data & Retrieval:** Vector Databases, Embeddings, RAG Pipelines, Pandas, NumPy
-- **Backend & Web:** FastAPI, Node.js, TypeScript, MERN Stack
+- **Backend & Web:** FastAPI, Node.js, TypeScript
 - **Tools:** Git, GitHub, Jupyter, Docker
 
 ---
