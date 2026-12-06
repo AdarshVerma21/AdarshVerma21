@@ -16,6 +16,14 @@
 
 ---
 
+### 🏆 Certifications
+
+- **Hugging Face:** LLM Course Fundamentals • AI Agents Fundamentals • MCP Course
+- **AWS:** Foundations of Prompt Engineering
+- **Kaggle:** Intermediate Machine Learning
+
+---
+
 ### ✍️ Writing
 
 - [Why Deepfake Detectors Fail on Unseen Manipulations (and How Ensemble Fusion Helps)](https://dev.to/adarshverma21/why-deepfake-detectors-fail-on-unseen-manipulations-and-how-ensemble-fusion-helps-251p)
