@@ -20,7 +20,9 @@
 
 - **Hugging Face:** LLM Course Fundamentals • AI Agents Fundamentals • MCP Course
 - **AWS:** Foundations of Prompt Engineering
-- **Kaggle:** Intermediate Machine Learning
+- **Kaggle:** Intermediate Machine Learning • Intro to Machine Learning
+- **freeCodeCamp:** Scientific Computing with Python (300 hours)
+- **HackerRank:** SQL (Intermediate)
 
 ---
 
