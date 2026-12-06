@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hi, I'm Adarsh Verma 👋
 
-<!--
-**AdarshVerma21/AdarshVerma21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Engineer** focused on building LLM applications, RAG systems, multi-agent workflows, and computer vision / deepfake detection.
 
-Here are some ideas to get you started:
+- 🔬 **Research & Building:** AI-powered deepfake detection (`deepscan-deepfake-detection`)
+- 🧠 **Focus Areas:** LLM Engineering • RAG & Vector Search • Multi-Agent Systems • Computer Vision
+- 📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/adarsh-verma-84499b394/) • [X (@AdarshVerma_02)](https://x.com/AdarshVerma_02)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack
+
+- **AI / ML:** Python, PyTorch, Hugging Face, LangChain / LangGraph, OpenAI / Gemini APIs
+- **Data & Retrieval:** Vector Databases, Embeddings, RAG Pipelines, Pandas, NumPy
+- **Backend & Web:** FastAPI, Node.js, TypeScript, MERN Stack
+- **Tools:** Git, GitHub, Jupyter, Docker
